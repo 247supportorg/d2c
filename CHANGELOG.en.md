@@ -28,6 +28,7 @@ The early days: no app code yet, just the groundwork — docs, config, and licen
 
 - **CHANGELOG.md** — A Turkish-language changelog recording everything done since the first commit.
 - **README.en.md** — An American English translation of `README.md`, written with a New York accent and a casual, street-smart tone. Same structure, same tech content; the license text stayed word-for-word since it's legal boilerplate.
+- **CHANGELOG.en.md** — This American English changelog, mirroring `CHANGELOG.md` entry for entry.
 
 ---
 
@@ -38,6 +39,7 @@ The early days: no app code yet, just the groundwork — docs, config, and licen
 | 2026-12-11 | `2eafa78` — *ilk* | Kicked the repo off; added `README.md` and `.gitignore`. |
 | 2026-12-11 | `8928016` — *lisans* | Added `LICENSE` (MIT) and updated the README's license section. |
 | 2026-12-11 | `bca3363` — *ChangeLog eklendi* | Added `CHANGELOG.md`. |
+| 2026-12-11 | `71e2616` — *NewYorkUS* | Added `README.en.md` and `CHANGELOG.en.md`. |
 
 ---
 

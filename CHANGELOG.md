@@ -8,11 +8,11 @@ Biçim, [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımında
 
 ## [Yayımlanmamış] — 2026-12-11
 
-Projenin henüz kodu bulunmayan, yalnızca temel belge ve yapılandırma dosyalarının oluşturulduğu başlangıç aşaması.
+Projenin henüz kodu bulunmayan, yalnızca temel belge ve yapılandırma dosyalarının oluşturulduğu başlangıç aşaması. Açıkçası bu, "inşaata başlamadan önce evrak işlerini toparlayalım" aşaması.
 
 ### Eklenenler
 
-- **README.md** — Projenin amacını Türkiye Türkçesiyle açıklayan kapsamlı belge eklendi. Belge; internet üzerinden akan verilerin (ağ trafiği, disk trafiği, yönetimsel araçlar, Zabbix/Prometheus gibi izleme ve monitör araçları, sosyal medya akışları, sohbet botları, Forgejo ve Woodpecker CI/CD süreçleri) tek bir dashboard üzerinden gözlemlenmesini hedefleyen bir Go tabanlı backend projesinin tanıtımını, özelliklerini, hedeflenen mimarisini, teknoloji seçimlerini, kurulum/kullanım akışını, yol haritasını ve katkı rehberini içerir.
+- **README.md** — Projenin amacını Türkiye Türkçesiyle açıklayan kapsamlı belge eklendi. Belge; internet üzerinden akan her türlü verinin (ağ trafiği, disk trafiği, yönetimsel araçlar, Zabbix/Prometheus gibi izleme ve monitör araçları, sosyal medya akışları, sohbet botları, Forgejo ve Woodpecker CI/CD süreçleri) tek bir dashboard üzerinden gözlemlenmesini hedefleyen bir Go tabanlı backend projesinin tanıtımını, özelliklerini, hedeflenen mimarisini, teknoloji seçimlerini, kurulum/kullanım akışını, yol haritasını ve katkı rehberini içerir.
 - **.gitignore** — Hem **Go** hem de **Emacs** geliştirme ortamına yönelik ignore kuralları eklendi:
   - Go: derleme çıktıları ve ikili dosyalar (`*.exe`, `*.so`, `*.dll`, `*.test` vb.), kapsam (coverage) çıktıları (`*.out`), yerel derleme dizinleri (`/bin/`, `/build/`, `/dist/`), Delve hata ayıklayıcı çıktıları (`__debug_bin*`) ve profil/iz (trace) dosyaları (`*.prof`, `*.pprof`, `*.trace`).
   - Emacs: derlenmiş Lisp dosyaları (`*.elc`, `*.eln`), yerel derleme önbelleği, kilit ve otomatik kayıt dosyaları (`.#*`, `#*#`), yedek dosyalar (`*~`), masaüstü/oturum/geçmiş dosyaları ve TRAMP geçmişi.
@@ -24,6 +24,12 @@ Projenin henüz kodu bulunmayan, yalnızca temel belge ve yapılandırma dosyala
 - **LICENSE** — Proje, **MIT Lisansı** ile lisanslandı. Telif hakkı: *Copyright (c) 2026-2027 Masscollabs Services*.
 - **README.md** — "Lisans" bölümü, önceden yer alan "Lisans bilgisi, proje olgunlaştığında eklenecektir." ifadesi yerine MIT lisans metniyle güncellendi.
 
+### Eklenenler (Belgeler ve ChangeLog)
+
+- **CHANGELOG.md** — İlk commit'ten itibaren yapılan her şeyi Türkiye Türkçesiyle kaydeden değişiklik günlüğü.
+- **README.en.md** — `README.md`'nin ABD İngilizcesi çevirisi; New York ağzıyla, gündelik ve sokak diline yakın bir tonla yazıldı. Aynı yapı ve teknik içerik korundu; lisans metni hukuki olduğu için birebir bırakıldı.
+- **CHANGELOG.en.md** — `CHANGELOG.md`'yi madde madde aynalayan bu ABD İngilizcesi değişiklik günlüğü.
+
 ---
 
 ## Commit Günlüğü
@@ -32,6 +38,8 @@ Projenin henüz kodu bulunmayan, yalnızca temel belge ve yapılandırma dosyala
 |-------|--------|----------|
 | 2026-12-11 | `2eafa78` — *ilk* | Proje deposunun başlatılması; `README.md` ve `.gitignore` eklendi. |
 | 2026-12-11 | `8928016` — *lisans* | `LICENSE` (MIT) eklendi ve README'nin lisans bölümü güncellendi. |
+| 2026-12-11 | `bca3363` — *ChangeLog eklendi* | `CHANGELOG.md` eklendi. |
+| 2026-12-11 | `71e2616` — *NewYorkUS* | `README.en.md` ve `CHANGELOG.en.md` eklendi. |
 
 ---
 
